@@ -1,5 +1,3 @@
-  Aqui está um README pronto para você colocar no seu projeto 👇
-
 📚 LIVRARIA NODE + POSTGRESQL
 
 API REST desenvolvida com Node.js, utilizando Express e banco de dados PostgreSQL.
